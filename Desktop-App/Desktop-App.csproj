@@ -1,0 +1,380 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FF73043B-A19C-44B6-B39E-5BA65B1BE787}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Desktop_App</RootNamespace>
+    <AssemblyName>Desktop-App</AssemblyName>
+    <LangVersion>8.0</LangVersion>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\Microsoft.Bcl.AsyncInterfaces.9.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.IO.Pipelines.9.0.0\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.Text.Encodings.Web.9.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.Text.Json.9.0.0\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\Team Nilpferd - IBS\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="GUI\AttributeControls\ActorsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\AttributeControls\ActorsControl.Designer.cs">
+      <DependentUpon>ActorsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\AttributeControls\PlantsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\AttributeControls\PlantsControl.Designer.cs">
+      <DependentUpon>PlantsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\AttributeControls\SensorsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\AttributeControls\SensorsControl.Designer.cs">
+      <DependentUpon>SensorsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\AttributeViews\ActorsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\AttributeViews\ActorsView.Designer.cs">
+      <DependentUpon>ActorsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\AttributeViews\PlantsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\AttributeViews\PlantsView.Designer.cs">
+      <DependentUpon>PlantsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\AttributeViews\SensorsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\AttributeViews\SensorsView.Designer.cs">
+      <DependentUpon>SensorsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\DeviceButtons\AttributeActivateButtons.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\DeviceButtons\AttributeActivateButtons.Designer.cs">
+      <DependentUpon>AttributeActivateButtons.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\DeviceButtons\DeviceActivateButtons.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\DeviceButtons\DeviceActivateButtons.Designer.cs">
+      <DependentUpon>DeviceActivateButtons.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\PropertiesButtonsHolder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\PropertiesButtonsHolder.Designer.cs">
+      <DependentUpon>PropertiesButtonsHolder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\ItemView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\ItemView.Designer.cs">
+      <DependentUpon>ItemView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\SystemView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\ItemViewControls\SystemView.Designer.cs">
+      <DependentUpon>SystemView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\MainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\MainScreen.Designer.cs">
+      <DependentUpon>MainScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\NewItemScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\NewItemScreen.Designer.cs">
+      <DependentUpon>NewItemScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\PropertiesItemScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\PropertiesItemScreen.Designer.cs">
+      <DependentUpon>PropertiesItemScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\SettingControls\AutoCareControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\SettingControls\AutoCareControl.Designer.cs">
+      <DependentUpon>AutoCareControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\SettingControls\ConnectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\SettingControls\ConnectionControl.Designer.cs">
+      <DependentUpon>ConnectionControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\SettingsScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\SettingsScreen.Designer.cs">
+      <DependentUpon>SettingsScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\SkinsItemScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\SkinsItemScreen.Designer.cs">
+      <DependentUpon>SkinsItemScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Logic\Connector.cs" />
+    <Compile Include="Logic\Creators\ActorCreator.cs" />
+    <Compile Include="Logic\Creators\ICreator.cs" />
+    <Compile Include="Logic\Creators\ItemCreator.cs" />
+    <Compile Include="Logic\Creators\PlantCreator.cs" />
+    <Compile Include="Logic\Creators\SensorCreator.cs" />
+    <Compile Include="Logic\ItemManager.cs" />
+    <Compile Include="Logic\ListManager.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Storage\Serializers\ActorSerializer.cs" />
+    <Compile Include="Storage\Serializers\ISerializer.cs" />
+    <Compile Include="Storage\Serializers\ItemSerializer.cs" />
+    <Compile Include="Storage\Serializers\PlantSerializer.cs" />
+    <Compile Include="Storage\Serializers\SensorSerializer.cs" />
+    <Compile Include="Storage\WareHouse.cs" />
+    <EmbeddedResource Include="GUI\AttributeControls\ActorsControl.resx">
+      <DependentUpon>ActorsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\AttributeControls\PlantsControl.resx">
+      <DependentUpon>PlantsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\AttributeControls\SensorsControl.resx">
+      <DependentUpon>SensorsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\ItemViewControls\AttributeViews\ActorsView.resx">
+      <DependentUpon>ActorsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\ItemViewControls\AttributeViews\PlantsView.resx">
+      <DependentUpon>PlantsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\ItemViewControls\AttributeViews\SensorsView.resx">
+      <DependentUpon>SensorsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\ItemViewControls\DeviceButtons\AttributeActivateButtons.resx">
+      <DependentUpon>AttributeActivateButtons.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\ItemViewControls\DeviceButtons\DeviceActivateButtons.resx">
+      <DependentUpon>DeviceActivateButtons.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\ItemViewControls\PropertiesButtonsHolder.resx">
+      <DependentUpon>PropertiesButtonsHolder.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\ItemViewControls\ItemView.resx">
+      <DependentUpon>ItemView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\ItemViewControls\SystemView.resx">
+      <DependentUpon>SystemView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\MainScreen.resx">
+      <DependentUpon>MainScreen.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\NewItemScreen.resx">
+      <DependentUpon>NewItemScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\PropertiesItemScreen.resx">
+      <DependentUpon>PropertiesItemScreen.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\SettingControls\AutoCareControl.resx">
+      <DependentUpon>AutoCareControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\SettingControls\ConnectionControl.resx">
+      <DependentUpon>ConnectionControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\SettingsScreen.resx">
+      <DependentUpon>SettingsScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\SkinsItemScreen.resx">
+      <DependentUpon>SkinsItemScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Items\Items.csproj">
+      <Project>{4af02086-f233-406c-a49a-a6c11fa34465}</Project>
+      <Name>Items</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\actor_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_item_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\confirm_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\device_off_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\device_on_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\discard_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heater_activate_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lamp_activate_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plant_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\properties_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pump_activate_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sensor_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sync_list_button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\actor_off_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plant_dead_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plant_good_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plant_ok_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plant_sick_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sensor_off_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\app_logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\startup_hint.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\actor_banner.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plant_banner.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sensor_banner.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sensor_on_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\actor_on_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\skins_button.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
