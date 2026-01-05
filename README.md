@@ -7,7 +7,7 @@ Zunächst eine kurze Zusammenfassung, worum es eigentlich geht:
 - **Ziel:** Eine C# Desktop-Anwendung zur Überwachung und Pflege von Pflanzen
 - **Dauer:** ~3 Monate (_Halbsemester_)
 - **Team:**
-  - Tom Aschkowski (_HTTP-Server Development_)
+  - Tom Aschkowski (_HTTP-Server Development_ (REST-API), ESP32 Programmierung)
   - Tobias Leismann (_Hardware Build_)
   - Robert Koch (_Desktop App Development_)
 
@@ -24,7 +24,7 @@ Zunächst eine kurze Zusammenfassung, worum es eigentlich geht:
 
 ## Start Guide
 
-Hier sind paar wesentliche Schritte, die man am Anfang durchgehen sollte, um das IBS richtig einzustellen.
+Hier sind paar wesentliche Schritte, die man am Anfang durchgehen sollte, um das Projekt richtig einzustellen.
 
 ### Hardware
 
@@ -63,7 +63,7 @@ und folge die Hinweise auf dem (_Start-_)Hauptbildschirm:
 3. Trage deine Pflanzen ein, indem jeder davon mind. einen zu überwachenden Attribut zugewiesen wird. Neue Pflanzen werden automatisch an ESP32 übergeben.
 4. Am Ende sollten alle definierte Pflanzen dem ESP32 übergeben werden. Drücke die Taste "_Änderungen Hochladen_" (_kreisförmige Pfeilchen_), um den aktuellsten Stand von deinem Gewächshaus zu ermitteln.
 
-Das war's! Deine Pflänzchen können nun automatisch bewässert werden °( ^w^)°
+Das war's! Die Pflanzen können nun automatisch bewässert werden.
 
 ## Architektur
 
