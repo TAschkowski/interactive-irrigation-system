@@ -1,6 +1,7 @@
-# Team Nilpferd - Interaktives Bewässerungssystem (IBS)
+# Interaktives Bewässerungssystem
 
-Hallo an alle ( OwO)/ Wir sind _Team Nilpferd_ - drei Ingenieurinformatiker der HTW Berlin, die in ihrem 3. Semester (_WiSe 2024/25_) an diesem Programmierprojekt stark und hart gearbeitet haben.
+Eine C# Desktop-Anwendung zur Überwachung und Pflege von Pflanzen mit einem ESP32 (Microcontroller)- entwickelt von drei Ingenieurinformatikern der HTW Berlin, die in ihrem 3. Semester (_WiSe 2024/25_) an diesem Programmierprojekt gearbeitet haben.
+
 Zunächst eine kurze Zusammenfassung, worum es eigentlich geht:
 - **Thema:** Bewässerungssystem
 - **Ziel:** Eine C# Desktop-Anwendung zur Überwachung und Pflege von Pflanzen
